@@ -12,7 +12,6 @@ Repository: [MachineLearning202627](https://github.com/tomasmuachoDSAN/MachineLe
 MachineLearning202627/
 ├── README.md
 ├── environment.yml
-├── ENUNCIADO_PROJETO/
 ├── notebooks/
 │   ├── Sections I-III - Business Needs, Exploration, Preprocessing and Simple Model.ipynb   (earlier homework)
 │   └── ML_Group11_Final.ipynb                                                              (final notebook)
@@ -21,7 +20,6 @@ MachineLearning202627/
 │   ├── test.csv
 │   ├── clientes.csv
 │   └── sample_submission.csv
-├── report/
 └── submissions/
     ├── submission_01_logreg_l1.csv   (earlier submission)
     ├── submission_final.csv          (final submission)

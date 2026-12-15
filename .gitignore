@@ -6,3 +6,6 @@ __pycache__/
 # Environments
 .venv/
 venv/
+
+# Project statement (not shared)
+ENUNCIADO_PROJETO/
