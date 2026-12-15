@@ -58,8 +58,8 @@ If the environment already exists, just activate it. Then open `notebooks/ML_Gro
 | ROC AUC | 0.8037 |
 | Precision | 0.7540 |
 | Recall | 0.8340 |
-| Eligible deployment rows | 6469 |
-| Predictions | 986 |
+| Training rows (after cleaning) | 6469 |
+| Test predictions | 986 |
 
 Kaggle public F1: **0.79104**.
 
@@ -78,4 +78,4 @@ The notebook ran from start to finish in two environments:
 
 In the course environment all 59 code cells ran in order without errors, and the outputs are saved in the notebook. Both environments gave the same main metrics and the same 986 predictions.
 
-The "Development history and revision log" section at the start of the notebook summarises each revision (up to Version 6), with its metrics, decisions and limitations. The grid-search results shown in Section 3.4 come from Version 4; Version 5 re-evaluates the selected candidates. The original notebook and first submission are kept in the repository. The final notebook reproduces the Version 5 and Version 6 metrics and submission predictions.
+The "Development history and revision log" section at the start of the notebook summarises each revision (up to Version 6) and what changed in it. The grid-search results shown in Section 3.4 come from Version 4; Version 5 re-evaluates the selected candidates. The original notebook and first submission are kept in the repository. The final notebook reproduces the Version 5 and Version 6 metrics and submission predictions.
