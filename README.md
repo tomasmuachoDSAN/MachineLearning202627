@@ -28,6 +28,8 @@ MachineLearning202627/
     └── results.json                  (final metrics)
 ```
 
+> **Note:** the notebook to read is `ML_Group11_Final.ipynb`, and the file submitted to Kaggle is `submission_final.csv`. The earlier notebook and `submission_01_logreg_l1.csv` are kept only to show how the project evolved from the intermediate delivery to the final version.
+
 ## How to run
 From the repository root:
 ```bash
